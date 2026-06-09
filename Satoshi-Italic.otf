@@ -1,0 +1,84 @@
+@font-face {
+    font-family: Satoshi;
+    src: url(../font/Satoshi_Complete/Fonts/WEB/css/satoshi.css);
+}
+:root{
+    --main-color:  #301ca0 ;
+    --heading-font: Satoshi ;
+}
+#wrapper{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+.banner{
+    border-radius: 20px;
+    padding: 40px;
+}
+.content{
+  height: 500px;
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  justify-content: end;
+  background-color: #073984;
+  border-radius: 10px;
+  margin:0 auto;
+
+}
+.mediaItems{
+    margin-left: -40px;
+}
+.mediaItems h6{
+    width: fit-content;
+    border-radius: 5px;
+}
+.mediaItems ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-left: -20px;
+}
+#blue{
+    width: fit-content;
+    color: #0D6EFD;
+    background-color: #0d6dfd25;
+    padding: 5px;
+    border-radius: 3px;
+    font-size: 13px;
+}
+@media (min-width: 768px) {
+    .col-md-2 {
+        flex: 0 0 auto;
+        width: 353px;
+    }
+}
+#posts{
+    margin-top: 30px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+#posts .card{
+    width: 330px;
+    height: fit-content;
+}
+#posts .card img{
+    border-radius: 4px;
+}
+.btn-holder{
+    display: flex;
+    justify-content: center;
+}#para{
+    width: 250px;
+    margin-right: 100px;
+}
+
+#footer{
+    background-color: rgba(128, 128, 128, 0.295);
+}
+#sec{
+    width: 130px;
+}

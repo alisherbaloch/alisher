@@ -1,0 +1,123 @@
+@font-face {
+    font-family: Satoshi;
+    src: url(../font/Satoshi_Complete/Fonts/WEB/css/satoshi.css);
+}
+:root{
+    --main-color:  #301ca0 ;
+    --heading-font: Satoshi ;
+}
+#wrapper{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+.banner{
+    border-radius: 20px;
+    padding: 40px;
+}
+.content{
+  height: 350px;
+  width: auto;
+  align-items: center;
+  background-color: rgba(128, 128, 128, 0.148);
+  border-radius: 10px;
+  margin:0 auto;
+  margin-bottom: 70px;
+}
+.content .icons{
+    width: 250px;
+    margin: 0 auto;
+    list-style: none;
+    height: min-content;
+    display: flex;
+    justify-content: center ;
+    margin-top: 30px;
+    gap: 15px;
+    padding-left: 0;
+}
+.content .icons li{
+    background-color: gray;
+    border-radius: 5px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content .icons li a{
+    text-decoration: none;
+     color: rgb(255, 255, 255);
+     font-size: 20px;
+     font-weight: 100;
+}
+.profile{
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.profile h5{
+    font-size: 18px;
+}
+.profile h6{
+    font-size: 12px;
+    font-weight: 500;
+    color: rgb(75, 75, 75);
+}
+.content .pg{
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 20px;
+    padding-left: 25%;
+    padding-right: 25%;
+}
+@media (max-width:768px) {
+    .content .pg{
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 20px;
+    padding-left: 0;
+    padding-right: 0;
+}
+    
+}
+
+
+
+
+
+@media (min-width: 768px) {
+    .col-md-2 {
+        flex: 0 0 auto;
+        width: 353px;
+    }
+}
+#posts{
+    margin-top: 30px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+#posts .card{
+    width: 330px;
+    height: fit-content;
+}
+#posts .card img{
+    border-radius: 4px;
+}
+.btn-holder{
+    display: flex;
+    justify-content: center;
+}#para{
+    width: 250px;
+    margin-right: 100px;
+}
+
+#footer{
+    background-color: rgba(128, 128, 128, 0.295);
+}
+#sec{
+    width: 130px;
+}
